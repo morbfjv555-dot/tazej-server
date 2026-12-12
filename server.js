@@ -82,3 +82,4 @@ app.get('/api/backup', check, (req, res) => {
 app.get('/', (req, res) => res.send('TAZEJ SYNC OK'));
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log('running ' + PORT));
+module.exports = app;
